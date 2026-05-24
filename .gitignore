@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac
+.DS_Store
+
+# Claude
+.claude/
+
+# Model files (large pickle files)
+*.pickle
+best_models/
+best_models_cnn/
+saved_models/
+
+# Dataset binaries (too large)
+codes/dataset/MNIST/*.gz
+
+# Pickle data
+idx.pickle
